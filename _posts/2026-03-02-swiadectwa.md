@@ -6,20 +6,13 @@ tags: [bielany]
 pinned: false
 ---
 
-Terminy świadectw dla rodziców dzieci komunijnych:
-* 8.03.2026
-* 12.04.2026 (sobota)
-* 11.05.2026 (poniedziałek - w czasie białego tygodnia)
-
-
 Tematy świadectw, kolejność jest dowolna!
 
 - [X] ~~Comiesięczny dialog małżeński~~
-- [ ] Reguła życia
+- [X] ~~Reguła życia~~
 - [X] ~~Uczestnictwo w rekolekcjach~~
 - [X] ~~Codzienna modlitwa osobista (spotkanie z Panem)~~
-- [ ] Regularne spotkanie ze Słowem Bożym
-- [ ] Codzienna modlitwa małżeńska
+- [X] ~~Codzienna modlitwa małżeńska~~
 - [X] ~~Codzienna modlitwa rodzinna~~
 
 
