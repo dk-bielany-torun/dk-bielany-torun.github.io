@@ -115,6 +115,11 @@ a:hover {
   border-bottom-color: var(--gold);
 }
 
+.site-nav a.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
 /* ── Main content ── */
 .page-content {
   padding: 2rem 0;
@@ -329,7 +334,7 @@ a:hover {
 }
 
 .tag-wrzosy {
-  background: #bc6c25;
+  background: #2a7f82;
 }
 
 .tag-oba {
@@ -353,6 +358,7 @@ a:hover {
 .post-header time {
   color: var(--text-light);
   font-size: 0.9rem;
+  margin-right: 0.5rem;
 }
 
 .post-content {
@@ -390,12 +396,29 @@ a:hover {
   height: auto;
   display: block;
   margin: 2rem auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
 }
 
 .post-content ul,
 .post-content ol {
   margin-bottom: 1rem;
   padding-left: 1.5rem;
+}
+
+.post-content li {
+  margin-bottom: 0.35rem;
+}
+
+.post-content li.task-list-item {
+  list-style: none;
+  margin-left: -1.5rem;
+}
+
+.post-content .task-list-item-checkbox {
+  margin-right: 0.5rem;
+  accent-color: var(--gold);
 }
 
 .post-footer {
