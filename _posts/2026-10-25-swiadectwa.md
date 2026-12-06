@@ -8,7 +8,7 @@ pinned: false
 
 Tematy świadectw, kolejność jest dowolna!
 
-- [ ] Comiesięczny dialog małżeński
+- [X] Comiesięczny dialog małżeński
 - [ ] Reguła życia
 - [ ] Uczestnictwo w rekolekcjach
 - [ ] Codzienna modlitwa osobista (spotkanie z Panem)
@@ -16,7 +16,7 @@ Tematy świadectw, kolejność jest dowolna!
 - [ ] Codzienna modlitwa rodzinna
 
 Terminy:
-- Listopad 2026 r. (trzecia niedziela miesiąca – 15 XI 2026),
+- ~~Listopad 2026 r. (trzecia niedziela miesiąca – 15 XI 2026),~~
 - Grudzień 2026 r. (druga niedziela miesiąca – 13 XII 2026),
 - Styczeń 2027 r. (druga niedziela miesiąca – 10 I 2027),
 - Luty 2027 r. (druga niedziela miesiąca – 14 II 2027),
